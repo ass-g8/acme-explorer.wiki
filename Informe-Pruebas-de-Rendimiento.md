@@ -36,6 +36,20 @@ Se determina que un número de usuarios concurrentes de 13500 o superior no es s
 
 En cuanto a las limitaciones hardware en la CPU, memoria, disco o red, se percibe que la red es el cuello de botella.
 
+La CPU incrementa bastante pero no hasta el límite:
+<img width="1440" alt="cpu" src="https://user-images.githubusercontent.com/44238816/226313577-506ea20f-78d7-4e54-bc00-3618a2d7f277.png">
+
+Observamos que la memoria se mantiene constante:
+<img width="1310" alt="memory" src="https://user-images.githubusercontent.com/44238816/226312704-d658b027-0b6e-4301-b2c2-07158948f636.png">
+
+
+Respecto al disco se mantiene:
+<img width="1310" alt="disk" src="https://user-images.githubusercontent.com/44238816/226313086-440da639-3dbc-4a6f-bd98-610fb16352da.png">
+
+
+Los resultados de la red son los que más sorprenden:
+<img width="1320" alt="network" src="https://user-images.githubusercontent.com/44238816/226312293-257b79c5-dbfc-4fe0-99b6-18ed28086195.png">
+
 
 ### Máximo número de usuarios concurrentes que el sistema soporta
 Para responder a esta pregunta se han generado diferentes lanzamientos, aún así las capturas que se muestran a continuación son las de la ejecución número 1 anteriormente definida. 
@@ -45,6 +59,8 @@ Se determina que un número de usuarios concurrentes de 12500 o menor es soporta
 <img width="1033" alt="Screenshot 2023-03-20 at 11 16 30" src="https://user-images.githubusercontent.com/44238816/226310862-b7ac4a97-1caf-4d01-b7ec-12ed70c9f189.png">
 
 Siendo en este caso el cuello de botella la red igual que anteriormente.
+
+<img width="1309" alt="memory12500" src="https://user-images.githubusercontent.com/44238816/226314363-82e4ad59-823a-4d9e-b14e-5be866dfdef9.png">
 
 ## Referencias 
 Para la configuración de los datos para las pruebas de rendimiento se ha tomado de referencia la información proporcionada en la documentación de Gatling, [Feeders](https://gatling.io/docs/gatling/reference/current/core/session/feeder/). En cuanto a la generación de datos de pruebas se emplea [Mockaroo](https://www.mockaroo.com/).

@@ -23,6 +23,19 @@ Para el análisis que se plantea en la asignatura, se muestran dos ejecuciones q
 * 13500 usuarios concurrentes en 100 segundos.
 
 ## Diagnóstico
+En el desarrollo y ejecución de los test de carga observamos que existen muchos factores que afectan al rendimiento del sistema, como por ejemplo un bucle de peticiones fallidas, los acceso continuados de escritura en la base de datos o incluso la lectura puede verse afectada según la cantidad de información que disponga en ese momento la base de datos (siendo una posible solución la paginación). Además de los recursos del servidor en el que se despliega el sistema o la base de datos que se emplea para almacenar la información. 
+
+Teniendo en cuenta todo lo anterior, los resultados que se han obtenido son los siguientes.
+
+### Mínimo número de usuarios concurrentes que el sistema NO soporta
+Para responder a esta pregunta se han generado diferentes lanzamientos, aún así las capturas que se muestran a continuación son las de la ejecución número 2 anteriormente definida. 
+
+Se determina que un número de usuarios concurrentes de 13500 o superior no es soportado por el sistema, ya que no cumple con los expectativas de rendimiento esperadas de 5 segundos de respuesta máxima y 1 segundo de respuesta media. En este caso, los valores de las estadísticas son respuesta máxima de casi 16 segundos y media de 3 segundos.
+
+<img width="1038" alt="Screenshot 2023-03-20 at 10 57 43" src="https://user-images.githubusercontent.com/44238816/226308034-f20eb274-5b4d-4a04-add8-9f08ab25fa91.png">
+
+En cuanto a las limitaciones hardware en la CPU, memoria, disco o red, se percibe que la red es el cuello de botella.
+
 
 
 

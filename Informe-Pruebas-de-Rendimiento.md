@@ -37,7 +37,7 @@ Se determina que un número de usuarios concurrentes de 13500 o superior no es s
 En cuanto a las limitaciones hardware en la CPU, memoria, disco o red, se percibe que la red es el cuello de botella.
 
 La CPU incrementa bastante pero no hasta el límite:
-<img width="1440" alt="cpu" src="https://user-images.githubusercontent.com/44238816/226313577-506ea20f-78d7-4e54-bc00-3618a2d7f277.png">
+<img width="1311" alt="cpu" src="https://user-images.githubusercontent.com/44238816/226314579-930994f6-8a97-4afb-bbd5-6a8c88b5dd8b.png">
 
 Observamos que la memoria se mantiene constante:
 <img width="1310" alt="memory" src="https://user-images.githubusercontent.com/44238816/226312704-d658b027-0b6e-4301-b2c2-07158948f636.png">

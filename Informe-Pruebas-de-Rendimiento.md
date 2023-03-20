@@ -5,7 +5,7 @@ A continuación, se presenta los escenarios planteados y los resultados obtenido
 ## Introducción
 Las pruebas de rendimiento determinan la capacidad de respuesta del sistema ante diferentes situaciones de carga y estrés. Gracias a estas también se puede conocer dónde hay posibles puntos de mejora en el código fuente, aspecto primordial si queremos optimizar recursos y tiempo empleado. 
 
-Sin embargo, en el momento de ejecución de los test de carga en la asignatura, se observa que el principal problema que ocasiona dificultades en el sistema para dar respuesta con un rendimiento adecuado son los datos. Aquí entran en juego funcionalidades incorporadas en Gatling, de modo que podemos configurar un escenario de pruebas lo más real posible. Gracias a los "feeders", se pueden introducir grandes volúmenes de datos que permiten que la mayoría de las peticiones puedan satisfacerse. 
+Sin embargo, en el momento de ejecución de los test de carga en la asignatura, se observa que el principal cuestión que ocasiona dificultades en el sistema para dar respuesta con un rendimiento adecuado son los datos. Aquí entran en juego funcionalidades incorporadas en Gatling, de modo que podemos configurar un escenario de pruebas lo más real posible. Gracias a los "feeders", se pueden introducir grandes volúmenes de datos que permiten que la mayoría de las peticiones puedan satisfacerse. 
 
 En el trabajo realizado en la asignatura se ha optado por realizar un hibrido, generando 10000 datos correctos y, entre 2500 y 40000 repetidos. Pudiendo detectar el mínimo número de usuarios concurrentes que el sistema no soporta y el máximo que el sistema soporta con un rendimiento adecuado.
 

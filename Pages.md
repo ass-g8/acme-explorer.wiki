@@ -1,1 +1,0 @@
-[Informe para las pruebas de rendimiento.](https://github.com/ass-g8/acme-explorer/wiki/_new)

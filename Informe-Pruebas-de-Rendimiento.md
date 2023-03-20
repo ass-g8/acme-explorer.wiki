@@ -37,7 +37,14 @@ Se determina que un número de usuarios concurrentes de 13500 o superior no es s
 En cuanto a las limitaciones hardware en la CPU, memoria, disco o red, se percibe que la red es el cuello de botella.
 
 
+### Máximo número de usuarios concurrentes que el sistema soporta
+Para responder a esta pregunta se han generado diferentes lanzamientos, aún así las capturas que se muestran a continuación son las de la ejecución número 1 anteriormente definida. 
 
+Se determina que un número de usuarios concurrentes de 12500 o menor es soportado por el sistema si la mayoría de las peticiones son correctas. Obteniendo un tiempo de respuesta máximo de aproximadamente 3 segundos y medio de menos de 1 segundo. 
+
+<img width="1033" alt="Screenshot 2023-03-20 at 11 16 30" src="https://user-images.githubusercontent.com/44238816/226310862-b7ac4a97-1caf-4d01-b7ec-12ed70c9f189.png">
+
+Siendo en este caso el cuello de botella la red igual que anteriormente.
 
 ## Referencias 
 Para la configuración de los datos para las pruebas de rendimiento se ha tomado de referencia la información proporcionada en la documentación de Gatling, [Feeders](https://gatling.io/docs/gatling/reference/current/core/session/feeder/). En cuanto a la generación de datos de pruebas se emplea [Mockaroo](https://www.mockaroo.com/).
